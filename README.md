@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hello! (:
 
-<!--
-**ChoseMaxime/ChoseMaxime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```yaml
+location: Québec, Canada
+education: 2nd year Computer Science student
 
-Here are some ideas to get you started:
+Coding_languages:
+  [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Java",
+    "Bash",
+    "MySql"
+  ]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning:
+  [
+    "C#",
+    "PHP",
+    "IT Networking"
+  ]
+
+hobbies: ["Gaming", "Music", "Hiking"]
+```
+## Profile Count View 
+
+![](https://komarev.com/ghpvc/?username=ChoseMaxime)
