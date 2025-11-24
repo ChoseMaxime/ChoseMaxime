@@ -24,5 +24,4 @@ Learning:
 hobbies: ["Gaming", "Music", "Hiking"]
 ```
 ## Profile Count View 
-
-![](https://komarev.com/ghpvc/?username=ChoseMaxime)
+![](https://komarev.com/ghpvc/?username=ChoseMaxime&color=403869)
